@@ -2,6 +2,12 @@
 
 Each release, newest first. Full notes and binaries are on the [releases page](https://github.com/aloki-alok/mctop/releases).
 
+## v0.22.1 (2026-12-12)
+
+- Fixes 22 known vulnerabilities that mctop's code reached, by building with Go 1.26.12 and updated `golang.org/x/net` and `goldmark`. Most were in Go's HTTP and TLS code. Run `mctop upgrade`.
+- The README is a short front page. The full reference moved to [docs/guide.md](./docs/guide.md).
+- New contributor guide, issue forms, and Discussions for questions.
+
 ## v0.22.0 (2026-12-12)
 
 - `mctop auth <url>` shows whether clients can register and sign in to an OAuth server: dynamic registration, client ID metadata documents, PKCE, HTTPS endpoints, refresh tokens, RFC 9207 `iss`, and a claude.ai verdict from Claude's published requirements.
